@@ -90,7 +90,7 @@
     "institution": "Google Research",
     "summary": "Three-stage prompt+topology optimisation. Key finding: \"optimise individual agents before composition\"; an optimised single agent with Self-Consistency beats a 9-agent SC with default prompts. Direct evidence that naive agent-counting hurts.",
     "tags": [],
-    "last_seen": "2026-11-23T01:12:21.252387+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00",
     "record_type": "scholarly_paper",
     "year": "2025"
   },
@@ -108,7 +108,7 @@
     "source_id": "arxiv-abs-2308.08155",
     "year": "2023",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -125,7 +125,7 @@
     "source_id": "arxiv-abs-2512.08296",
     "year": "2025",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -142,7 +142,7 @@
     "source_id": "arxiv-abs-2605.12923",
     "year": "2026",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -160,7 +160,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-16T01:05:24.388116+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.19429",
@@ -177,7 +177,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-09T01:04:52.904184+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.10939",
@@ -194,7 +194,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-09T01:04:52.904184+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.38990",
@@ -211,7 +211,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-02T01:05:37.605129+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.31875",
@@ -228,7 +228,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-02T01:05:37.605129+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.30580",
@@ -298,7 +298,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.30968",
@@ -378,7 +378,7 @@
     "key": "arxiv:2611.16986",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-16T01:05:24.388116+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.40492",
@@ -456,7 +456,7 @@
     "key": "arxiv:2610.38950",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2607.14046",
@@ -473,7 +473,7 @@
     "key": "arxiv:2607.14046",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2606.27398",
@@ -509,7 +509,7 @@
     "key": "doi:10.1108/ils-11-2024-0148",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://doi.org/10.1111/bjet.70047",
@@ -528,7 +528,7 @@
     "key": "doi:10.1111/bjet.70047",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.23058",
@@ -551,7 +551,7 @@
     "key": "arxiv:2611.23058",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.21501",
@@ -597,7 +597,7 @@
     "key": "arxiv:2611.15170",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.03882",
@@ -619,7 +619,7 @@
     "key": "arxiv:2611.03882",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.41057",
@@ -643,7 +643,7 @@
     "key": "arxiv:2610.41057",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.08703",
@@ -671,7 +671,7 @@
     "key": "arxiv:2610.08703",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.06532",
@@ -695,7 +695,7 @@
     "key": "arxiv:2610.06532",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.06506",
@@ -719,7 +719,7 @@
     "key": "arxiv:2610.06506",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.38346",
@@ -747,7 +747,7 @@
     "key": "arxiv:2609.38346",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.33720",
@@ -774,7 +774,7 @@
     "key": "arxiv:2609.33720",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.29874",
@@ -795,7 +795,7 @@
     "key": "arxiv:2609.29874",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.29517",
@@ -816,7 +816,7 @@
     "key": "arxiv:2608.29517",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.21165",
@@ -839,7 +839,7 @@
     "key": "arxiv:2608.21165",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.28619",
@@ -868,7 +868,7 @@
     "key": "arxiv:2608.28619",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2607.19291",
@@ -890,6 +890,241 @@
     "key": "arxiv:2607.19291",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2609.13494",
+    "title": "Generative AI and Extended Reality in Collaborative Architectural Design Education: An Exploratory Studio Study",
+    "url": "https://arxiv.org/abs/2609.13494",
+    "institution": "",
+    "summary": "Architectural design education relies heavily on visual ideation and representation to support collaborative learning in studio environments. Recent advances in generative artificial intelligence (GenAI) and extended reality (XR) offer new opportunities for rapid idea exploration and immersive spatial visualization. This exploratory mixed-methods classroom study investigated how GenAI-assisted multi-user XR influenced collaborative architectural conceptual design. We developed GenARch, a pipeline that integrates GenAI-based visual generation with collaborative XR environments, and deployed it ",
+    "authors": [
+      "Yao Xiao",
+      "Max Chen",
+      "Yichen Li",
+      "Nathaniel Powers",
+      "Maxwell Wiesenfeld",
+      "Gillian Smith",
+      "Soroush Farzin",
+      "Shichao Liu"
+    ],
+    "published": "2026-09-11",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: collaborative learning agent"
+    ],
+    "source_id": "arxiv-search-collab-learning-agent",
+    "year": "2026",
+    "key": "arxiv:2609.13494",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.31573",
+    "title": "The Paradox of Agency-Preserving AI: Negotiating Learner Agency in Layered Human-AI Interactions",
+    "url": "https://arxiv.org/abs/2611.31573",
+    "institution": "",
+    "summary": "Generative AI is increasingly used by learners in cognitively demanding tasks, but its capacity to provide immediate solutions raises concerns about decreased learner agency. Meta-level AI systems that provide reflective and metacognitive scaffolding have emerged as a promising approach to supporting learners' self-regulation. However, these systems introduce a fundamental paradox: AI intended to preserve learner agency can itself constrain that agency by regulating when, how, and why learners should reflect. To investigate this challenge, we conducted a co-design workshop with 18 students eng",
+    "authors": [
+      "Yueling Fan",
+      "Jacqueline Wong",
+      "Olov Engwall",
+      "Olga Viberg"
+    ],
+    "published": "2026-11-23",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2611.31573",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2610.31335",
+    "title": "What the submission does not show: Complexifying cognitive offloading in students' mathematical work with LLMs",
+    "url": "https://arxiv.org/abs/2610.31335",
+    "institution": "",
+    "summary": "A common concern is that using large language models (LLMs) lets students offload mathematical work that tasks are designed to elicit. Yet such claims often rest on outcomes (e.g., submitted solutions), rather than on evidence of students' work with LLMs. We followed 23 first-year linear algebra students as they solved three differently designed homework tasks with LLMs. Drawing on self-regulated learning and choice-affluent environments, we interpreted each of 429 prompts as a trace of a regulatory event and compared 59 chatlogs with the problem solutions the students submitted. Prompts forme",
+    "authors": [
+      "Igor' Kontorovich",
+      "Miriam N. Wallach"
+    ],
+    "published": "2026-10-22",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2610.31335",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2610.13399",
+    "title": "RegulaTutor: A Theory-Informed Framework for Long-Term Personalized Learning",
+    "url": "https://arxiv.org/abs/2610.13399",
+    "institution": "",
+    "summary": "Long-term personalized tutoring requires language models to translate a learner's evolving history into appropriate instructional support. Existing LLM-based tutoring systems use memory and retrieval to personalize responses, but the pedagogical rationale linking historical evidence to teaching strategies is not always explicit. We introduce RegulaTutor, a theory-informed framework for long-term personalized tutoring that connects historical evidence, learner interpretation, and learner-facing instruction. Guided by self-regulated learning (SRL) research, its tutoring harness operationalizes a",
+    "authors": [
+      "Yonggang Li",
+      "Boqian Han",
+      "Rui Sheng",
+      "Yushi Sun",
+      "Zixin Chen"
+    ],
+    "published": "2026-10-09",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2610.13399",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2609.33750",
+    "title": "An Empirical Study on how Computing Students Interact with Large Language Models for Learning Purposes",
+    "url": "https://arxiv.org/abs/2609.33750",
+    "institution": "",
+    "summary": "Large Language Models (LLM) have become popular tools in education. Therefore, understanding how students interact with LLMs for learning purposes is an important aspect of the responsible design and development of LLM based learning tools. However, existing research has focused on evaluating model performance, specific use cases, and students' attitudes toward LLM in education. There has been limited empirical work exploring students' interaction strategies with LLMs in computing education. This study draws on Self Regulated Learning (SRL) theory and conducts a survey of 225 undergraduate and",
+    "authors": [
+      "Opetunde Ibitoye",
+      "Saheed Popoola"
+    ],
+    "published": "2026-09-27",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2609.33750",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2606.15509",
+    "title": "What do you mean by human-AI collaboration: Prerequisite functions and the affordances needed to achieve it",
+    "url": "https://arxiv.org/abs/2606.15509",
+    "institution": "",
+    "summary": "The concept of 'collaboration' has been extended rapidly to describe what people now do with conversational agents, intelligent tutors, adaptive platforms, and generative artificial intelligence (AI) tools in general. This chapter asks what is gained and lost when a demanding concept from the learning sciences is applied so freely. Returning to long-standing accounts of collaborative learning, it reconstructs the requirements that a situation, an interaction, and a set of cognitive processes have historically had to meet before being called collaborative. Human-AI collaboration requires a part",
+    "authors": [
+      "Mutlu Cukurova"
+    ],
+    "published": "2026-06-13",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2606.15509",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2606.08568",
+    "title": "Regulating the AI Tutor: Intentions, Help-Seeking, and Self-Regulated Learning in Adolescent GenAI Use",
+    "url": "https://arxiv.org/abs/2606.08568",
+    "institution": "",
+    "summary": "Generative AI (GenAI) tools are now common learning companions for adolescents, yet how they regulate their use during authentic learning tasks remains poorly understood. Self-regulated learning (SRL) and high-level help-seeking (HS) are commonly proposed as safeguards against passive or shortcut-oriented use, but most empirical studies focus on aggregate learning outcomes rather than these moment-to-moment processes during AI-supported learning. This work-in-progress examines open-ended conversational data from 98 Grade-9 students across three German Gymnasium schools, who used a web-based Mi",
+    "authors": [
+      "Rania Abdelghani",
+      "Peter Kaiser",
+      "Kou Murayama"
+    ],
+    "published": "2026-06-07",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2606.08568",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2605.25419",
+    "title": "Capture-Calibrate-Coach: A Graph-Based Framework for Knowledge Monitoring Estimation and Adaptive Feedback",
+    "url": "https://arxiv.org/abs/2605.25419",
+    "institution": "",
+    "summary": "Effective learning support requires understanding not only what learners know but also how accurately they perceive their own understanding. This metacognitive dimension, known as knowledge monitoring, fundamentally influences self-regulated learning, yet this dimension remains underexplored in current systems. This paper introduces the Capture-Calibrate-Coach (3C) framework for adaptive learning support. The Capture phase extracts learners' perceived knowledge states from open-ended self-reports to construct a heterogeneous graph linking learners and knowledge concepts. The Calibrate phase ap",
+    "authors": [
+      "Gen Li",
+      "Li Chen",
+      "Cheng Tang",
+      "Boxuan Ma",
+      "Yuncheng Jiang",
+      "Daisuke Deguchi",
+      "Takayoshi Yamashita",
+      "Atsushi Shimada"
+    ],
+    "published": "2026-05-25",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2605.25419",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2605.24142",
+    "title": "A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints",
+    "url": "https://arxiv.org/abs/2605.24142",
+    "institution": "",
+    "summary": "Metacognitive theories provide foundational frameworks for understanding self-regulated learning, yet they lack systematic integration into comprehensive scenario taxonomies capable of guiding AI-enhanced professional development interventions. Existing models inadequately specify how metacognitive components combine into distinct learning scenarios or how professionals progress from novice to expert functioning. A six-node open systems model, consisting of Environment, Input, Processes, Structures, Output, and Feedback, was developed by synthesizing four major theoretical frameworks. Combinat",
+    "authors": [
+      "David C. Gibson",
+      "Mary Elizabeth Azukas",
+      "Meryem Yilmaz Soylu"
+    ],
+    "published": "2026-05-22",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2605.24142",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://doi.org/10.5281/zenodo.20133747",
+    "title": "ECONOMIC EFFICIENCY OF AI ALGORITHMS FOR EDUCATIONAL CONTENT GENERATION IN DISTANCE LEARNING",
+    "url": "https://doi.org/10.5281/zenodo.20133747",
+    "institution": "",
+    "summary": "This article analyses the economic efficiency of artificial intelligence (AI) algorithms applied to the generation of educational content in distance learning environments. Drawing on industry analyses by Grand View Research, Global Growth Insights, Custom Market Insights, and Mordor Intelligence, on corporate case studies of IBM, Cisco, Dow Chemical, Khan Academy, and Coursera, and on peer-reviewed research published in 2024–2026, the paper documents that the global distance-learning market is expected to grow from USD 52.43 billion in 2024 to USD 479.04 billion by 2034 at a CAGR of 24.02%, w",
+    "tags": [
+      "fallback-search",
+      "openalex-search"
+    ],
+    "source_id": "search_fallback:openalex",
+    "publication_type": "article",
+    "openalex_id": "https://openalex.org/W7160950473",
+    "year": "2026",
+    "key": "doi:10.5281/zenodo.20133747",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-11-30T01:03:55.118772+00:00"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Search hits that failed the relevance gate. Not shown as papers; move an entry's `record` back into papers.json to restore it.",
-  "updated_at": "2026-11-23T01:12:21.261385+00:00",
+  "updated_at": "2026-11-30T01:03:55.147376+00:00",
   "items": [
     {
       "title": "MAMath-Bench: Process-Aware and Robust Evaluation of Multimodal Multi-Agent Mathematical Reasoning",
@@ -1369,6 +1369,177 @@
       "status": "rejected_by_filter",
       "week_tag": "2026-W48",
       "queued_at": "2026-11-23T01:12:21.261381+00:00"
+    },
+    {
+      "title": "Adopting AI Technologies without Traps: A Multi-Agent Reinforcement Learning Framework",
+      "url": "https://arxiv.org/abs/2611.30200",
+      "source_id": "arxiv-search-multi-agent-edu",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147200+00:00"
+    },
+    {
+      "title": "From Images to Grounded Edits: A Real-World Benchmark for Chinese Grammatical Error Correction in Handwritten Essays",
+      "url": "https://arxiv.org/abs/2611.17966",
+      "source_id": "arxiv-search-multi-agent-edu",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147215+00:00"
+    },
+    {
+      "title": "Distributed Linear Bandits for Freshness-Aware Preprocessing in MEC-Enabled Digital Twin Networks",
+      "url": "https://arxiv.org/abs/2611.05115",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147233+00:00"
+    },
+    {
+      "title": "Movable-Element Multi-Functional RIS-Assisted Hybrid RSMA-NOMA: A Constrained Hybrid Reinforcement Learning Approach",
+      "url": "https://arxiv.org/abs/2610.34701",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147238+00:00"
+    },
+    {
+      "title": "Collaborative Learning and Reasoning over Model Slices",
+      "url": "https://arxiv.org/abs/2610.12927",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147242+00:00"
+    },
+    {
+      "title": "Decentralized collaborative continual learning: A multi-objective minimization-based technique",
+      "url": "https://arxiv.org/abs/2610.10882",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147246+00:00"
+    },
+    {
+      "title": "Collaborative Personalized Preference Alignment for LLMs under Data Deficiency",
+      "url": "https://arxiv.org/abs/2610.05898",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147250+00:00"
+    },
+    {
+      "title": "Distributed Subliminal Learning: Replacing Model Updates with Random-Carrier Outputs",
+      "url": "https://arxiv.org/abs/2610.05378",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147255+00:00"
+    },
+    {
+      "title": "Learning from Unreliable Trajectories: Adversarially-Robust Federated Q-Learning",
+      "url": "https://arxiv.org/abs/2610.06918",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147259+00:00"
+    },
+    {
+      "title": "LLM-Based Schema-Aware Split Learning for Privacy-Preserving Mental Distress Prediction Across Heterogeneous Surveys",
+      "url": "https://arxiv.org/abs/2609.15871",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147263+00:00"
+    },
+    {
+      "title": "Cloud-Edge LLM Collaborative Learning via Accelerating Personalized Bilevel Optimization",
+      "url": "https://arxiv.org/abs/2609.15664",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147267+00:00"
+    },
+    {
+      "title": "From Euclidean to Graph-Structured Data: A Survey of Collaborative Learning",
+      "url": "https://arxiv.org/abs/2609.02984",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147271+00:00"
+    },
+    {
+      "title": "Provably Efficient Federated Reinforcement Learning with Linear Function Approximation and Logarithmic Communication Cost",
+      "url": "https://arxiv.org/abs/2609.00193",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147275+00:00"
+    },
+    {
+      "title": "Autonomous Collaborative Learning Among an Ensemble of Tsetlin Machines with Consensus-Based Inference",
+      "url": "https://arxiv.org/abs/2607.20124",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147279+00:00"
+    },
+    {
+      "title": "PFAdapter: Hierarchical LoRA Decomposition for Personalized Federated MLLMs",
+      "url": "https://arxiv.org/abs/2607.12111",
+      "source_id": "arxiv-search-collab-learning-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147283+00:00"
+    },
+    {
+      "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
+      "url": "https://arxiv.org/abs/2611.23219",
+      "source_id": "arxiv-search-srl-ai",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147288+00:00"
+    },
+    {
+      "title": "MOTOR-Bench: A Real-world Dataset and Multi-agent Framework for Zero-shot Human Mental State Understanding",
+      "url": "https://arxiv.org/abs/2605.09703",
+      "source_id": "arxiv-search-srl-ai",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147294+00:00"
+    },
+    {
+      "title": "Protective-Design Pre-Emption in Child-Facing Generative AI",
+      "url": "https://doi.org/10.48550/arxiv.2611.32352",
+      "source_id": "search_fallback:openalex",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147359+00:00"
+    },
+    {
+      "title": "Heterogeneous Agent Collaborative Reinforcement Learning",
+      "url": "https://doi.org/10.48550/arxiv.2603.02604",
+      "source_id": "search_fallback:openalex",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W49",
+      "queued_at": "2026-11-30T01:03:55.147367+00:00"
     }
   ]
 }

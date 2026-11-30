@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-23T01:12:21.368662+00:00",
-  "last_updated": "2026-11-23T01:12:21.262814+00:00",
-  "latest_week_tag": "2026-W48",
-  "latest_report_url": "/ai-education-system-map/reports/weekly/2026-W48.md",
-  "github_report_path": "reports/weekly/2026-W48.md",
+  "generated_at": "2026-11-30T01:03:56.007205+00:00",
+  "last_updated": "2026-11-30T01:03:55.435643+00:00",
+  "latest_week_tag": "2026-W49",
+  "latest_report_url": "/ai-education-system-map/reports/weekly/2026-W49.md",
+  "github_report_path": "reports/weekly/2026-W49.md",
   "totals": {
-    "papers": 47,
+    "papers": 57,
     "references": 33,
     "systems": 10,
     "people": 16,
     "timeline_events": 11,
     "stable_sources": 52,
-    "active_sources": 40
+    "active_sources": 41
   },
   "this_week": {
-    "new_papers": 15,
+    "new_papers": 10,
     "new_references": 0,
-    "new_systems": 22,
+    "new_systems": 26,
     "new_people": 5,
     "fallback_status": {
       "ran": true,
@@ -29,6 +29,12 @@
     }
   },
   "weekly_archive": [
+    {
+      "week_tag": "2026-W49",
+      "report_path": "reports/weekly/2026-W49.md",
+      "new_papers": 10,
+      "generated_at": "2026-11-30T01:03:55.149573+00:00"
+    },
     {
       "week_tag": "2026-W48",
       "report_path": "reports/weekly/2026-W48.md",
@@ -139,17 +145,16 @@
     }
   ],
   "review_queue": {
-    "open": 89,
-    "total": 110
+    "open": 108,
+    "total": 129
   },
   "source_health": {
     "stable_sources": 52,
-    "active_sources": 40,
-    "source_errors_count": 3,
+    "active_sources": 41,
+    "source_errors_count": 2,
     "source_errors": {
-      "arxiv-search-multi-agent-edu": "arxiv_api_http_429; fetch_TimeoutError",
-      "arxiv-search-collab-learning-agent": "arxiv_api_fetch_TimeoutError",
-      "arxiv-search-srl-ai": "arxiv_api_fetch_TimeoutError"
+      "arxiv-search-multi-agent-edu": "arxiv_api_fetch_TimeoutError",
+      "arxiv-search-ai-education-agent": "arxiv_api_http_429"
     },
     "fallback_status": {
       "ran": true,
@@ -173,34 +178,46 @@
       "arxiv-abs-2605.12923": [
         "https://arxiv.org/abs/2605.12923"
       ],
+      "arxiv-search-multi-agent-edu": [
+        "https://arxiv.org/abs/2611.30200",
+        "https://arxiv.org/abs/2611.17966",
+        "https://arxiv.org/abs/2611.16986",
+        "https://arxiv.org/abs/2610.26943",
+        "https://arxiv.org/abs/2610.24498",
+        "https://arxiv.org/abs/2610.00035",
+        "https://arxiv.org/abs/2609.19429",
+        "https://arxiv.org/abs/2609.13348",
+        "https://arxiv.org/abs/2609.12851",
+        "https://arxiv.org/abs/2609.10939"
+      ],
       "arxiv-search-ai-education-agent": [
-        "https://arxiv.org/abs/2611.23613",
+        "https://arxiv.org/abs/2611.30200",
         "https://arxiv.org/abs/2611.23058",
-        "https://arxiv.org/abs/2611.21501",
-        "https://arxiv.org/abs/2611.19299",
-        "https://arxiv.org/abs/2611.15460",
+        "https://arxiv.org/abs/2611.17966",
+        "https://arxiv.org/abs/2611.16986",
         "https://arxiv.org/abs/2611.15170",
-        "https://arxiv.org/abs/2611.13410",
-        "https://arxiv.org/abs/2611.13144",
-        "https://arxiv.org/abs/2611.12799",
-        "https://arxiv.org/abs/2611.12222",
-        "https://arxiv.org/abs/2611.07558",
-        "https://arxiv.org/abs/2611.10014",
-        "https://arxiv.org/abs/2611.05709",
-        "https://arxiv.org/abs/2611.05636",
-        "https://arxiv.org/abs/2611.03882"
+        "https://arxiv.org/abs/2611.03882",
+        "https://arxiv.org/abs/2610.41057",
+        "https://arxiv.org/abs/2610.38990",
+        "https://arxiv.org/abs/2610.33105",
+        "https://arxiv.org/abs/2610.31875"
       ],
       "arxiv-search-collab-learning-agent": [
-        "https://arxiv.org/abs/2611.25868",
-        "https://arxiv.org/abs/2611.24466",
-        "https://arxiv.org/abs/2611.24367",
-        "https://arxiv.org/abs/2611.24362",
-        "https://arxiv.org/abs/2611.24221",
-        "https://arxiv.org/abs/2611.23747",
-        "https://arxiv.org/abs/2611.23362",
-        "https://arxiv.org/abs/2611.22439",
-        "https://arxiv.org/abs/2611.22310",
-        "https://arxiv.org/abs/2611.20100"
+        "https://arxiv.org/abs/2611.05115",
+        "https://arxiv.org/abs/2610.38990",
+        "https://arxiv.org/abs/2610.34701",
+        "https://arxiv.org/abs/2610.12927",
+        "https://arxiv.org/abs/2610.10882",
+        "https://arxiv.org/abs/2610.05898",
+        "https://arxiv.org/abs/2610.05378",
+        "https://arxiv.org/abs/2610.06918",
+        "https://arxiv.org/abs/2609.15871",
+        "https://arxiv.org/abs/2609.15664",
+        "https://arxiv.org/abs/2609.13494",
+        "https://arxiv.org/abs/2609.02984",
+        "https://arxiv.org/abs/2609.00193",
+        "https://arxiv.org/abs/2607.20124",
+        "https://arxiv.org/abs/2607.12111"
       ],
       "arxiv-search-learning-analytics-ai": [
         "https://arxiv.org/abs/2610.41057",
@@ -220,16 +237,21 @@
         "https://arxiv.org/abs/2606.14113"
       ],
       "arxiv-search-srl-ai": [
+        "https://arxiv.org/abs/2611.31573",
+        "https://arxiv.org/abs/2611.23219",
         "https://arxiv.org/abs/2610.38950",
+        "https://arxiv.org/abs/2610.31335",
+        "https://arxiv.org/abs/2610.13399",
+        "https://arxiv.org/abs/2609.33750",
         "https://arxiv.org/abs/2608.21618",
-        "https://arxiv.org/abs/2608.13040",
-        "https://arxiv.org/abs/2608.02553",
         "https://arxiv.org/abs/2607.14046",
-        "https://arxiv.org/abs/2607.13387",
         "https://arxiv.org/abs/2606.28472",
-        "https://arxiv.org/abs/2606.27398",
-        "https://arxiv.org/abs/2606.24136",
-        "https://arxiv.org/abs/2606.23991"
+        "https://arxiv.org/abs/2606.15509",
+        "https://arxiv.org/abs/2606.08568",
+        "https://arxiv.org/abs/2605.25419",
+        "https://arxiv.org/abs/2605.24142",
+        "https://arxiv.org/abs/2605.12923",
+        "https://arxiv.org/abs/2605.09703"
       ],
       "oulu-hi": [
         "https://www.oulu.fi/en/hybrid-intelligence"
@@ -275,12 +297,12 @@
         "https://doi.org/10.1108/ils-11-2024-0148",
         "https://doi.org/10.3390/cmtr19040039",
         "https://doi.org/10.1111/bjet.70047",
-        "https://doi.org/10.3390/app16052202",
+        "https://doi.org/10.11648/j.stpp.20261002.13",
         "https://doi.org/10.1145/3817001",
-        "https://doi.org/10.48550/arxiv.2607.11881",
         "https://doi.org/10.48550/arxiv.2510.19252",
-        "https://doi.org/10.24197/h4q4ec21",
-        "https://doi.org/10.62381/h261619"
+        "https://doi.org/10.48550/arxiv.2607.11881",
+        "https://doi.org/10.62381/h261619",
+        "https://doi.org/10.24197/h4q4ec21"
       ]
     },
     "source_counts": {
@@ -288,11 +310,11 @@
       "arxiv-abs-2502.02533": 1,
       "arxiv-abs-2512.08296": 1,
       "arxiv-abs-2605.12923": 1,
-      "arxiv-search-multi-agent-edu": 0,
-      "arxiv-search-ai-education-agent": 15,
-      "arxiv-search-collab-learning-agent": 10,
+      "arxiv-search-multi-agent-edu": 10,
+      "arxiv-search-ai-education-agent": 10,
+      "arxiv-search-collab-learning-agent": 15,
       "arxiv-search-learning-analytics-ai": 15,
-      "arxiv-search-srl-ai": 10,
+      "arxiv-search-srl-ai": 15,
       "oulu-hi": 1,
       "oulu-lead": 1,
       "oulu-let": 1,
@@ -326,7 +348,7 @@
       "conf-bjet": 1,
       "search_fallback": 48
     },
-    "last_run": "2026-11-23T01:12:21.263258+00:00",
+    "last_run": "2026-11-30T01:03:55.542134+00:00",
     "registry_version": "1.3.0"
   },
   "system_cards": [
@@ -592,6 +614,36 @@
         "tags": [
           "arxiv-search",
           "arXiv search: learning analytics AI"
+        ]
+      },
+      {
+        "title": "The Paradox of Agency-Preserving AI: Negotiating Learner Agency in Layered Human-AI Interactions",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2611.31573",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "Capture-Calibrate-Coach: A Graph-Based Framework for Knowledge Monitoring Estimation and Adaptive Feedback",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2605.25419",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2605.24142",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
         ]
       }
     ],
@@ -879,6 +931,56 @@
           "arxiv-search",
           "arXiv search: learning analytics AI"
         ]
+      },
+      {
+        "title": "Generative AI and Extended Reality in Collaborative Architectural Design Education: An Exploratory Studio Study",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2609.13494",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: collaborative learning agent"
+        ]
+      },
+      {
+        "title": "An Empirical Study on how Computing Students Interact with Large Language Models for Learning Purposes",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2609.33750",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "What do you mean by human-AI collaboration: Prerequisite functions and the affordances needed to achieve it",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2606.15509",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "Regulating the AI Tutor: Intentions, Help-Seeking, and Self-Regulated Learning in Adolescent GenAI Use",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2606.08568",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "ECONOMIC EFFICIENCY OF AI ALGORITHMS FOR EDUCATIONAL CONTENT GENERATION IN DISTANCE LEARNING",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.20133747",
+        "related_system": "fallback-search",
+        "tags": [
+          "fallback-search",
+          "openalex-search"
+        ]
       }
     ],
     "Agent infrastructure papers": [
@@ -1003,6 +1105,26 @@
         "tags": [
           "arxiv-search",
           "arXiv search: learning analytics AI"
+        ]
+      },
+      {
+        "title": "What the submission does not show: Complexifying cognitive offloading in students' mathematical work with LLMs",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2610.31335",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "RegulaTutor: A Theory-Informed Framework for Long-Term Personalized Learning",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2610.13399",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
         ]
       }
     ]
