@@ -60,13 +60,20 @@ class ReviewQueueCli(unittest.TestCase):
         queue = self.read("review-queue.json")
         queue["items"][1]["status"] = "quarantined_from_papers"
         (self.data / "review-queue.json").write_text(json.dumps(queue))
+        # The live queue may already carry open entries of its own (the weekly
+        # watcher adds rejected candidates every run), so the fixture's open
+        # count is whatever the copied queue holds -- not a hardcoded 1.
+        open_before = sum(1 for x in queue["items"]
+                          if x.get("status") in cli.OPEN_STATUSES)
         summary = self.read("dashboard-summary.json")
-        summary["review_queue"]["open"] = 1
+        summary["review_queue"]["open"] = open_before
         (self.data / "dashboard-summary.json").write_text(json.dumps(summary))
         entry = queue["items"][1]
         self.assertEqual(self.run_cli("dismiss", entry["url"])[0], 0)
         self.assertEqual(self.read("review-queue.json")["items"][1]["status"], "dismissed")
-        self.assertEqual(self.read("dashboard-summary.json")["review_queue"]["open"], 0)
+        # Dismissing the pending entry must drop the open count by exactly one.
+        self.assertEqual(self.read("dashboard-summary.json")["review_queue"]["open"],
+                         open_before - 1)
         size = len(self.read("review-queue.json")["items"])
         paper = self.read("papers.json")[-1]
         again = [{"title": entry["title"], "url": entry["url"], "source_id": "s",
