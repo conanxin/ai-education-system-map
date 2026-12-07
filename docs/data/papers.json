@@ -90,7 +90,7 @@
     "institution": "Google Research",
     "summary": "Three-stage prompt+topology optimisation. Key finding: \"optimise individual agents before composition\"; an optimised single agent with Self-Consistency beats a 9-agent SC with default prompts. Direct evidence that naive agent-counting hurts.",
     "tags": [],
-    "last_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00",
     "record_type": "scholarly_paper",
     "year": "2025"
   },
@@ -108,7 +108,7 @@
     "source_id": "arxiv-abs-2308.08155",
     "year": "2023",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -125,7 +125,7 @@
     "source_id": "arxiv-abs-2512.08296",
     "year": "2025",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -142,7 +142,7 @@
     "source_id": "arxiv-abs-2605.12923",
     "year": "2026",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -160,7 +160,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.19429",
@@ -211,7 +211,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.31875",
@@ -298,7 +298,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.30968",
@@ -378,7 +378,7 @@
     "key": "arxiv:2611.16986",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.40492",
@@ -410,7 +410,7 @@
     "key": "arxiv:2610.40492",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-16T01:05:24.388116+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.29804",
@@ -456,7 +456,7 @@
     "key": "arxiv:2610.38950",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2607.14046",
@@ -473,7 +473,7 @@
     "key": "arxiv:2607.14046",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2606.27398",
@@ -509,7 +509,7 @@
     "key": "doi:10.1108/ils-11-2024-0148",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://doi.org/10.1111/bjet.70047",
@@ -528,7 +528,7 @@
     "key": "doi:10.1111/bjet.70047",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.23058",
@@ -551,7 +551,7 @@
     "key": "arxiv:2611.23058",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.21501",
@@ -574,7 +574,7 @@
     "key": "arxiv:2611.21501",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-23T01:12:21.252387+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.15170",
@@ -643,7 +643,7 @@
     "key": "arxiv:2610.41057",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.08703",
@@ -671,7 +671,7 @@
     "key": "arxiv:2610.08703",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.06532",
@@ -695,7 +695,7 @@
     "key": "arxiv:2610.06532",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.06506",
@@ -719,7 +719,7 @@
     "key": "arxiv:2610.06506",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.38346",
@@ -747,7 +747,7 @@
     "key": "arxiv:2609.38346",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.33720",
@@ -774,7 +774,7 @@
     "key": "arxiv:2609.33720",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.29874",
@@ -795,7 +795,7 @@
     "key": "arxiv:2609.29874",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.29517",
@@ -816,7 +816,7 @@
     "key": "arxiv:2608.29517",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.21165",
@@ -839,7 +839,7 @@
     "key": "arxiv:2608.21165",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.28619",
@@ -868,7 +868,7 @@
     "key": "arxiv:2608.28619",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2607.19291",
@@ -890,7 +890,7 @@
     "key": "arxiv:2607.19291",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-23T01:12:21.252387+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.13494",
@@ -918,7 +918,7 @@
     "key": "arxiv:2609.13494",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.31573",
@@ -942,7 +942,7 @@
     "key": "arxiv:2611.31573",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.31335",
@@ -964,7 +964,7 @@
     "key": "arxiv:2610.31335",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.13399",
@@ -989,7 +989,7 @@
     "key": "arxiv:2610.13399",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.33750",
@@ -1011,7 +1011,7 @@
     "key": "arxiv:2609.33750",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2606.15509",
@@ -1032,7 +1032,7 @@
     "key": "arxiv:2606.15509",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2606.08568",
@@ -1055,7 +1055,7 @@
     "key": "arxiv:2606.08568",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2605.25419",
@@ -1083,7 +1083,7 @@
     "key": "arxiv:2605.25419",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2605.24142",
@@ -1106,7 +1106,7 @@
     "key": "arxiv:2605.24142",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-11-30T01:03:55.118772+00:00"
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   },
   {
     "id": "https://doi.org/10.5281/zenodo.20133747",
@@ -1126,5 +1126,217 @@
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
     "last_seen": "2026-11-30T01:03:55.118772+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.35679",
+    "title": "On Applications of Natural Language Processing and Artificial Intelligence in Intelligent Tutoring Systems",
+    "url": "https://arxiv.org/abs/2611.35679",
+    "institution": "",
+    "summary": "Intelligent tutoring systems adapt instruction by estimating what a student understands, selecting what the student should encounter next, and delivering interventions that support learning. Natural language processing and artificial intelligence offer new ways to improve this loop because tutoring systems are built around linguistic and educational artifacts: questions, hints, explanations, standards, knowledge components, and student histories. This dissertation studies where those techniques help, where they fail, and how they should be connected to specific tutoring functions. The disserta",
+    "authors": [
+      "Kia Karbasi"
+    ],
+    "published": "2026-11-26",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: multi-agent education"
+    ],
+    "source_id": "arxiv-search-multi-agent-edu",
+    "year": "2026",
+    "key": "arxiv:2611.35679",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.03603",
+    "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+    "url": "https://arxiv.org/abs/2612.03603",
+    "institution": "",
+    "summary": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills. The mapping replaces the user story, funct",
+    "authors": [
+      "Dmytro Nochevnov"
+    ],
+    "published": "2026-12-02",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: AI education agent"
+    ],
+    "source_id": "arxiv-search-ai-education-agent",
+    "year": "2026",
+    "key": "arxiv:2612.03603",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.00952",
+    "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+    "url": "https://arxiv.org/abs/2612.00952",
+    "institution": "",
+    "summary": "Adaptive learning and curricular coordination are strategies for student success that work by opposite means. Adaptive learning increases variation among learners, whereas coordination holds a common core across sections. Earlier adaptive systems contained the conflict by selecting and sequencing content written in advance. Agents built on large language models compose content at the moment of use, so the content itself varies across learners. This article presents the AI-Enhanced Dynamic Curriculum Integration Framework (AID-CIF), a synthesis of Activity Theory, Technological Pedagogical Cont",
+    "authors": [
+      "Juan B. Gutiérrez"
+    ],
+    "published": "2026-12-01",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: AI education agent"
+    ],
+    "source_id": "arxiv-search-ai-education-agent",
+    "year": "2026",
+    "key": "arxiv:2612.00952",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.35774",
+    "title": "Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker",
+    "url": "https://arxiv.org/abs/2611.35774",
+    "institution": "",
+    "summary": "AI coding agents are changing what students need to know about programming: less time may be spent on syntax and grammar, but more practice is required to frame problems, review generated code, and make ethical design choices. This paper presents a classroom-ready example for teaching vibe coding: creating a map hacker for the Command & Conquer: Red Alert game that reveals every unit on the map. Built with an AI coding agent and the game's open-source code, we use the project to highlight the strengths and limits of vibe coding. The AI agent was effective for scoped implementation, debugging, ",
+    "authors": [
+      "Yunfei Hou",
+      "Xiangyu Li",
+      "Yue Dong",
+      "Jia Chen",
+      "Evangelos Papalexakis"
+    ],
+    "published": "2026-11-26",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: AI education agent"
+    ],
+    "source_id": "arxiv-search-ai-education-agent",
+    "year": "2026",
+    "key": "arxiv:2611.35774",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.02967",
+    "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
+    "url": "https://arxiv.org/abs/2612.02967",
+    "institution": "",
+    "summary": "Self-regulated learning (SRL) involves planning, monitoring, and adjusting learning activities, including decisions about seeking and using support. The growing use of generative artificial intelligence (GenAI) in education changes these decisions by allowing learners to delegate aspects of cognitive and metacognitive work to AI. Academic writing provides a setting for examining these changes because students repeatedly evaluate evidence, develop arguments, and revise drafts. Yet essay quality alone cannot reveal how students regulate writing with AI, and digital traces about student interacti",
+    "authors": [
+      "Xinyu Li",
+      "Luzhen Tang",
+      "Mengyu Xia",
+      "Zijian Li",
+      "Dragan Gašević",
+      "Yizhou Fan"
+    ],
+    "published": "2026-12-02",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2612.02967",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://arxiv.org/abs/2611.36822",
+    "title": "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
+    "url": "https://arxiv.org/abs/2611.36822",
+    "institution": "",
+    "summary": "Programming is the largest and one of the most token-intensive uses of coding assistants, yet their interfaces conceal the tokens, energy, and water behind each request, and introductory courses do not teach this cost. Resource-awareness instruction must make these requirements understandable without discouraging productive help-seeking. This paper develops Scout, a game-based instructional framework that connects programming practice with the interpretation of resource demand. A design synthesis of self-regulated learning, formative feedback, and conjecture mapping yields six instructional pr",
+    "authors": [
+      "Abdur R. Shahid",
+      "Ahmed Imteaj"
+    ],
+    "published": "2026-11-27",
+    "tags": [
+      "arxiv-search",
+      "arXiv search: self-regulated learning AI"
+    ],
+    "source_id": "arxiv-search-srl-ai",
+    "year": "2026",
+    "key": "arxiv:2611.36822",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://doi.org/10.55041/ijsmt.v2i4.108",
+    "title": "Enabling Equitable and Scalable Education Through AI:Adoption, Challenges, and Opportunities",
+    "url": "https://doi.org/10.55041/ijsmt.v2i4.108",
+    "institution": "",
+    "summary": "Artificial Intelligence (AI) is rapidly reshaping India’s education ecosystem, influencing pedagogy, assessment, administration, and personalized learning pathways. This study presents a comprehensive analysis of AI adoption across K-12 education, higher education, vocational training, and online learning platforms in India. Drawing upon peer-reviewed research, market intelligence reports, and government policy documents, including the National Education Policy 2020, the report identifies significant sectoral, regional, and institutional disparities in AI integration. Adoption rates range from",
+    "tags": [
+      "fallback-search",
+      "openalex-search"
+    ],
+    "source_id": "search_fallback:openalex",
+    "publication_type": "article",
+    "openalex_id": "https://openalex.org/W7152442588",
+    "year": "2026",
+    "key": "doi:10.55041/ijsmt.v2i4.108",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://doi.org/10.5281/zenodo.23580338",
+    "title": "Tutores de IA: desempeño asistido, aprendizaje autónomo y transferencia / AI tutors: assisted performance, unaided learning and transfer",
+    "url": "https://doi.org/10.5281/zenodo.23580338",
+    "institution": "",
+    "summary": "El desempeño obtenido mientras un tutor generativo está disponible no permite identificar, por sí solo, lo que el estudiante podrá hacer después sin ayuda. Este artículo examina una selección de experimentos de educación secundaria y superior, herramientas que asisten a estudiantes o a tutores humanos, y documentos de adopción y orientación institucional. La síntesis distingue práctica asistida, prueba autónoma inmediata, retención diferida, transferencia y evaluación del curso, y registra para cada estudio el diseño (ensayo aleatorizado individual, por aula o cruzado; laboratorio o campo), la",
+    "tags": [
+      "fallback-search",
+      "openalex-search"
+    ],
+    "source_id": "search_fallback:openalex",
+    "publication_type": "article",
+    "openalex_id": "https://openalex.org/W7223200741",
+    "year": "2026",
+    "key": "doi:10.5281/zenodo.23580338",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://doi.org/10.5281/zenodo.24625947",
+    "title": "Artificial Intelligence in Classroom Teaching: A Review",
+    "url": "https://doi.org/10.5281/zenodo.24625947",
+    "institution": "",
+    "summary": "Artificial intelligence (AI) has moved from the margins of educational research into ordinary classrooms. Intelligent tutoring systems, adaptive learning platforms, automated assessment tools and, since late 2022, generative AI chatbots built on large language models (LLMs) are now used by teachers and students at every level of schooling. This paper reviews the literature on AI in classroom teaching. It examines how AI is defined in education, the main classroom applications, the evidence on learning outcomes, the changing role of the teacher, and the ethical, pedagogical and practical challe",
+    "tags": [
+      "fallback-search",
+      "openalex-search"
+    ],
+    "source_id": "search_fallback:openalex",
+    "publication_type": "article",
+    "openalex_id": "https://openalex.org/W7240556914",
+    "year": "2026",
+    "key": "doi:10.5281/zenodo.24625947",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://doi.org/10.1007/s10648-026-10202-y",
+    "title": "When Can AI Models Explain Learning? Validity Criteria for AI as Cognitive Models in Education",
+    "url": "https://doi.org/10.1007/s10648-026-10202-y",
+    "institution": "",
+    "summary": "Traditional verbal theories in educational psychology often remain underspecified at the mechanistic level. While they offer rich descriptive constructs and conceptual insights, they provide limited accounts of how learning processes unfold dynamically and causally. Here, “verbal” denotes theories stated in prose and qualitative relations rather than as formal, computational process models. This lack of mechanistic precision constrains rigorous theory testing, limits integration across levels of analysis, and reduces the potential to design interventions grounded in explanatory understanding o",
+    "tags": [
+      "fallback-search",
+      "openalex-search"
+    ],
+    "source_id": "search_fallback:openalex",
+    "publication_type": "article",
+    "openalex_id": "https://openalex.org/W7169613397",
+    "year": "2026",
+    "key": "doi:10.1007/s10648-026-10202-y",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-07T01:07:34.735227+00:00"
   }
 ]

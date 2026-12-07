@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T01:03:56.007205+00:00",
-  "last_updated": "2026-11-30T01:03:55.435643+00:00",
-  "latest_week_tag": "2026-W49",
-  "latest_report_url": "/ai-education-system-map/reports/weekly/2026-W49.md",
-  "github_report_path": "reports/weekly/2026-W49.md",
+  "generated_at": "2026-12-07T01:07:35.826617+00:00",
+  "last_updated": "2026-12-07T01:07:34.936508+00:00",
+  "latest_week_tag": "2026-W50",
+  "latest_report_url": "/ai-education-system-map/reports/weekly/2026-W50.md",
+  "github_report_path": "reports/weekly/2026-W50.md",
   "totals": {
-    "papers": 57,
+    "papers": 67,
     "references": 33,
     "systems": 10,
     "people": 16,
@@ -16,7 +16,7 @@
   "this_week": {
     "new_papers": 10,
     "new_references": 0,
-    "new_systems": 26,
+    "new_systems": 28,
     "new_people": 5,
     "fallback_status": {
       "ran": true,
@@ -29,6 +29,12 @@
     }
   },
   "weekly_archive": [
+    {
+      "week_tag": "2026-W50",
+      "report_path": "reports/weekly/2026-W50.md",
+      "new_papers": 10,
+      "generated_at": "2026-12-07T01:07:34.936166+00:00"
+    },
     {
       "week_tag": "2026-W49",
       "report_path": "reports/weekly/2026-W49.md",
@@ -145,17 +151,14 @@
     }
   ],
   "review_queue": {
-    "open": 108,
-    "total": 129
+    "open": 121,
+    "total": 142
   },
   "source_health": {
     "stable_sources": 52,
     "active_sources": 41,
-    "source_errors_count": 2,
-    "source_errors": {
-      "arxiv-search-multi-agent-edu": "arxiv_api_fetch_TimeoutError",
-      "arxiv-search-ai-education-agent": "arxiv_api_http_429"
-    },
+    "source_errors_count": 0,
+    "source_errors": {},
     "fallback_status": {
       "ran": true,
       "queries": 12,
@@ -179,28 +182,38 @@
         "https://arxiv.org/abs/2605.12923"
       ],
       "arxiv-search-multi-agent-edu": [
+        "https://arxiv.org/abs/2611.35679",
+        "https://arxiv.org/abs/2611.32125",
         "https://arxiv.org/abs/2611.30200",
+        "https://arxiv.org/abs/2611.23613",
+        "https://arxiv.org/abs/2611.18183",
         "https://arxiv.org/abs/2611.17966",
         "https://arxiv.org/abs/2611.16986",
+        "https://arxiv.org/abs/2611.12222",
+        "https://arxiv.org/abs/2611.02758",
+        "https://arxiv.org/abs/2610.40492",
         "https://arxiv.org/abs/2610.26943",
         "https://arxiv.org/abs/2610.24498",
-        "https://arxiv.org/abs/2610.00035",
-        "https://arxiv.org/abs/2609.19429",
-        "https://arxiv.org/abs/2609.13348",
-        "https://arxiv.org/abs/2609.12851",
-        "https://arxiv.org/abs/2609.10939"
+        "https://arxiv.org/abs/2610.23234",
+        "https://arxiv.org/abs/2610.22701",
+        "https://arxiv.org/abs/2610.16543"
       ],
       "arxiv-search-ai-education-agent": [
+        "https://arxiv.org/abs/2612.03603",
+        "https://arxiv.org/abs/2612.01168",
+        "https://arxiv.org/abs/2612.00952",
+        "https://arxiv.org/abs/2612.00078",
+        "https://arxiv.org/abs/2611.39634",
+        "https://arxiv.org/abs/2611.37509",
+        "https://arxiv.org/abs/2611.37390",
+        "https://arxiv.org/abs/2611.36974",
+        "https://arxiv.org/abs/2611.35774",
         "https://arxiv.org/abs/2611.30200",
+        "https://arxiv.org/abs/2611.26510",
+        "https://arxiv.org/abs/2611.23613",
         "https://arxiv.org/abs/2611.23058",
-        "https://arxiv.org/abs/2611.17966",
-        "https://arxiv.org/abs/2611.16986",
-        "https://arxiv.org/abs/2611.15170",
-        "https://arxiv.org/abs/2611.03882",
-        "https://arxiv.org/abs/2610.41057",
-        "https://arxiv.org/abs/2610.38990",
-        "https://arxiv.org/abs/2610.33105",
-        "https://arxiv.org/abs/2610.31875"
+        "https://arxiv.org/abs/2611.21501",
+        "https://arxiv.org/abs/2611.19299"
       ],
       "arxiv-search-collab-learning-agent": [
         "https://arxiv.org/abs/2611.05115",
@@ -237,6 +250,8 @@
         "https://arxiv.org/abs/2606.14113"
       ],
       "arxiv-search-srl-ai": [
+        "https://arxiv.org/abs/2612.02967",
+        "https://arxiv.org/abs/2611.36822",
         "https://arxiv.org/abs/2611.31573",
         "https://arxiv.org/abs/2611.23219",
         "https://arxiv.org/abs/2610.38950",
@@ -249,9 +264,7 @@
         "https://arxiv.org/abs/2606.15509",
         "https://arxiv.org/abs/2606.08568",
         "https://arxiv.org/abs/2605.25419",
-        "https://arxiv.org/abs/2605.24142",
-        "https://arxiv.org/abs/2605.12923",
-        "https://arxiv.org/abs/2605.09703"
+        "https://arxiv.org/abs/2605.24142"
       ],
       "oulu-hi": [
         "https://www.oulu.fi/en/hybrid-intelligence"
@@ -294,14 +307,14 @@
       ],
       "search_fallback": [
         "https://openalex.org/W7202007207",
+        "https://doi.org/10.1111/bjet.70047",
         "https://doi.org/10.1108/ils-11-2024-0148",
         "https://doi.org/10.3390/cmtr19040039",
-        "https://doi.org/10.1111/bjet.70047",
         "https://doi.org/10.11648/j.stpp.20261002.13",
         "https://doi.org/10.1145/3817001",
         "https://doi.org/10.48550/arxiv.2510.19252",
         "https://doi.org/10.48550/arxiv.2607.11881",
-        "https://doi.org/10.62381/h261619",
+        "https://doi.org/10.5281/zenodo.19353467",
         "https://doi.org/10.24197/h4q4ec21"
       ]
     },
@@ -310,8 +323,8 @@
       "arxiv-abs-2502.02533": 1,
       "arxiv-abs-2512.08296": 1,
       "arxiv-abs-2605.12923": 1,
-      "arxiv-search-multi-agent-edu": 10,
-      "arxiv-search-ai-education-agent": 10,
+      "arxiv-search-multi-agent-edu": 15,
+      "arxiv-search-ai-education-agent": 15,
       "arxiv-search-collab-learning-agent": 15,
       "arxiv-search-learning-analytics-ai": 15,
       "arxiv-search-srl-ai": 15,
@@ -348,7 +361,7 @@
       "conf-bjet": 1,
       "search_fallback": 48
     },
-    "last_run": "2026-11-30T01:03:55.542134+00:00",
+    "last_run": "2026-12-07T01:07:34.937174+00:00",
     "registry_version": "1.3.0"
   },
   "system_cards": [
@@ -640,6 +653,16 @@
         "title": "A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints",
         "year": "2026",
         "url": "https://arxiv.org/abs/2605.24142",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2612.02967",
         "related_system": "arxiv-search",
         "tags": [
           "arxiv-search",
@@ -981,6 +1004,76 @@
           "fallback-search",
           "openalex-search"
         ]
+      },
+      {
+        "title": "On Applications of Natural Language Processing and Artificial Intelligence in Intelligent Tutoring Systems",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2611.35679",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: multi-agent education"
+        ]
+      },
+      {
+        "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2612.03603",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: AI education agent"
+        ]
+      },
+      {
+        "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2612.00952",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: AI education agent"
+        ]
+      },
+      {
+        "title": "Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2611.35774",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: AI education agent"
+        ]
+      },
+      {
+        "title": "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2611.36822",
+        "related_system": "arxiv-search",
+        "tags": [
+          "arxiv-search",
+          "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "Tutores de IA: desempeño asistido, aprendizaje autónomo y transferencia / AI tutors: assisted performance, unaided learning and transfer",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.23580338",
+        "related_system": "fallback-search",
+        "tags": [
+          "fallback-search",
+          "openalex-search"
+        ]
+      },
+      {
+        "title": "When Can AI Models Explain Learning? Validity Criteria for AI as Cognitive Models in Education",
+        "year": "2026",
+        "url": "https://doi.org/10.1007/s10648-026-10202-y",
+        "related_system": "fallback-search",
+        "tags": [
+          "fallback-search",
+          "openalex-search"
+        ]
       }
     ],
     "Agent infrastructure papers": [
@@ -1125,6 +1218,26 @@
         "tags": [
           "arxiv-search",
           "arXiv search: self-regulated learning AI"
+        ]
+      },
+      {
+        "title": "Enabling Equitable and Scalable Education Through AI:Adoption, Challenges, and Opportunities",
+        "year": "2026",
+        "url": "https://doi.org/10.55041/ijsmt.v2i4.108",
+        "related_system": "fallback-search",
+        "tags": [
+          "fallback-search",
+          "openalex-search"
+        ]
+      },
+      {
+        "title": "Artificial Intelligence in Classroom Teaching: A Review",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.24625947",
+        "related_system": "fallback-search",
+        "tags": [
+          "fallback-search",
+          "openalex-search"
         ]
       }
     ]

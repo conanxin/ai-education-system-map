@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Search hits that failed the relevance gate. Not shown as papers; move an entry's `record` back into papers.json to restore it.",
-  "updated_at": "2026-11-30T01:03:55.147376+00:00",
+  "updated_at": "2026-12-07T01:07:34.751553+00:00",
   "items": [
     {
       "title": "MAMath-Bench: Process-Aware and Robust Evaluation of Multimodal Multi-Agent Mathematical Reasoning",
@@ -1540,6 +1540,123 @@
       "status": "rejected_by_filter",
       "week_tag": "2026-W49",
       "queued_at": "2026-11-30T01:03:55.147367+00:00"
+    },
+    {
+      "title": "LARF: Learning-aligned Reasoning Framework for Search Relevance",
+      "url": "https://arxiv.org/abs/2611.32125",
+      "source_id": "arxiv-search-multi-agent-edu",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751343+00:00"
+    },
+    {
+      "title": "When Should a Virtual Patient Ask? RISP-Guided Proactive Information Seeking in Multi-Agent Patient Simulation",
+      "url": "https://arxiv.org/abs/2611.18183",
+      "source_id": "arxiv-search-multi-agent-edu",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751395+00:00"
+    },
+    {
+      "title": "Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs",
+      "url": "https://arxiv.org/abs/2612.01168",
+      "source_id": "arxiv-search-ai-education-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751407+00:00"
+    },
+    {
+      "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay",
+      "url": "https://arxiv.org/abs/2612.00078",
+      "source_id": "arxiv-search-ai-education-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751411+00:00"
+    },
+    {
+      "title": "Patient Register Does Not Alter Clinical AI Diagnosis: A 115,200-Call Paired Equivalence Study",
+      "url": "https://arxiv.org/abs/2611.39634",
+      "source_id": "arxiv-search-ai-education-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751415+00:00"
+    },
+    {
+      "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+      "url": "https://arxiv.org/abs/2611.37509",
+      "source_id": "arxiv-search-ai-education-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751419+00:00"
+    },
+    {
+      "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2611.37390",
+      "source_id": "arxiv-search-ai-education-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751422+00:00"
+    },
+    {
+      "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
+      "url": "https://arxiv.org/abs/2611.36974",
+      "source_id": "arxiv-search-ai-education-agent",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751426+00:00"
+    },
+    {
+      "title": "AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher",
+      "url": "https://arxiv.org/abs/2611.26510",
+      "source_id": "arxiv-search-ai-education-agent",
+      "reason": "ml_jargon_not_education",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751430+00:00"
+    },
+    {
+      "title": "CLASSROOM MANAGEMENT TECHNIQUES AND LEVEL OF STUDENT MOTIVATION IN PHYSICAL EDUCATION",
+      "url": "https://doi.org/10.5281/zenodo.19353467",
+      "source_id": "search_fallback:openalex",
+      "reason": "no_ai_agent_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751498+00:00"
+    },
+    {
+      "title": "SKASE Journal of Translation and Interpretation 2026 19/1",
+      "url": "https://doi.org/10.33542/jti2026-1-0",
+      "source_id": "search_fallback:openalex",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751509+00:00"
+    },
+    {
+      "title": "WideSeek: Advancing Wide Research via Multi-Agent Scaling",
+      "url": "https://doi.org/10.48550/arxiv.2602.02636",
+      "source_id": "search_fallback:openalex",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751545+00:00"
+    },
+    {
+      "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
+      "url": "https://doi.org/10.48550/arxiv.2612.03298",
+      "source_id": "search_fallback:openalex",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W50",
+      "queued_at": "2026-12-07T01:07:34.751548+00:00"
     }
   ]
 }

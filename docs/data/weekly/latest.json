@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30T01:03:55.435643+00:00",
-  "week_tag": "2026-W49",
-  "source_report": "reports/weekly/2026-W49.md",
-  "github_report_path": "reports/weekly/2026-W49.md",
-  "page_report_url": "/ai-education-system-map/reports/weekly/2026-W49.md",
+  "updated_at": "2026-12-07T01:07:34.936508+00:00",
+  "week_tag": "2026-W50",
+  "source_report": "reports/weekly/2026-W50.md",
+  "github_report_path": "reports/weekly/2026-W50.md",
+  "page_report_url": "/ai-education-system-map/reports/weekly/2026-W50.md",
   "new_papers": 10,
   "new_references": 0,
-  "new_systems": 26,
+  "new_systems": 28,
   "new_people": 5,
   "tech_stack_updated": 0,
   "fallback_status": {
@@ -23,8 +23,8 @@
     "arxiv-abs-2502.02533": 1,
     "arxiv-abs-2512.08296": 1,
     "arxiv-abs-2605.12923": 1,
-    "arxiv-search-multi-agent-edu": 10,
-    "arxiv-search-ai-education-agent": 10,
+    "arxiv-search-multi-agent-edu": 15,
+    "arxiv-search-ai-education-agent": 15,
     "arxiv-search-collab-learning-agent": 15,
     "arxiv-search-learning-analytics-ai": 15,
     "arxiv-search-srl-ai": 15,
@@ -75,28 +75,38 @@
       "https://arxiv.org/abs/2605.12923"
     ],
     "arxiv-search-multi-agent-edu": [
+      "https://arxiv.org/abs/2611.35679",
+      "https://arxiv.org/abs/2611.32125",
       "https://arxiv.org/abs/2611.30200",
+      "https://arxiv.org/abs/2611.23613",
+      "https://arxiv.org/abs/2611.18183",
       "https://arxiv.org/abs/2611.17966",
       "https://arxiv.org/abs/2611.16986",
+      "https://arxiv.org/abs/2611.12222",
+      "https://arxiv.org/abs/2611.02758",
+      "https://arxiv.org/abs/2610.40492",
       "https://arxiv.org/abs/2610.26943",
       "https://arxiv.org/abs/2610.24498",
-      "https://arxiv.org/abs/2610.00035",
-      "https://arxiv.org/abs/2609.19429",
-      "https://arxiv.org/abs/2609.13348",
-      "https://arxiv.org/abs/2609.12851",
-      "https://arxiv.org/abs/2609.10939"
+      "https://arxiv.org/abs/2610.23234",
+      "https://arxiv.org/abs/2610.22701",
+      "https://arxiv.org/abs/2610.16543"
     ],
     "arxiv-search-ai-education-agent": [
+      "https://arxiv.org/abs/2612.03603",
+      "https://arxiv.org/abs/2612.01168",
+      "https://arxiv.org/abs/2612.00952",
+      "https://arxiv.org/abs/2612.00078",
+      "https://arxiv.org/abs/2611.39634",
+      "https://arxiv.org/abs/2611.37509",
+      "https://arxiv.org/abs/2611.37390",
+      "https://arxiv.org/abs/2611.36974",
+      "https://arxiv.org/abs/2611.35774",
       "https://arxiv.org/abs/2611.30200",
+      "https://arxiv.org/abs/2611.26510",
+      "https://arxiv.org/abs/2611.23613",
       "https://arxiv.org/abs/2611.23058",
-      "https://arxiv.org/abs/2611.17966",
-      "https://arxiv.org/abs/2611.16986",
-      "https://arxiv.org/abs/2611.15170",
-      "https://arxiv.org/abs/2611.03882",
-      "https://arxiv.org/abs/2610.41057",
-      "https://arxiv.org/abs/2610.38990",
-      "https://arxiv.org/abs/2610.33105",
-      "https://arxiv.org/abs/2610.31875"
+      "https://arxiv.org/abs/2611.21501",
+      "https://arxiv.org/abs/2611.19299"
     ],
     "arxiv-search-collab-learning-agent": [
       "https://arxiv.org/abs/2611.05115",
@@ -133,6 +143,8 @@
       "https://arxiv.org/abs/2606.14113"
     ],
     "arxiv-search-srl-ai": [
+      "https://arxiv.org/abs/2612.02967",
+      "https://arxiv.org/abs/2611.36822",
       "https://arxiv.org/abs/2611.31573",
       "https://arxiv.org/abs/2611.23219",
       "https://arxiv.org/abs/2610.38950",
@@ -145,9 +157,7 @@
       "https://arxiv.org/abs/2606.15509",
       "https://arxiv.org/abs/2606.08568",
       "https://arxiv.org/abs/2605.25419",
-      "https://arxiv.org/abs/2605.24142",
-      "https://arxiv.org/abs/2605.12923",
-      "https://arxiv.org/abs/2605.09703"
+      "https://arxiv.org/abs/2605.24142"
     ],
     "oulu-hi": [
       "https://www.oulu.fi/en/hybrid-intelligence"
@@ -190,35 +200,35 @@
     ],
     "search_fallback": [
       "https://openalex.org/W7202007207",
+      "https://doi.org/10.1111/bjet.70047",
       "https://doi.org/10.1108/ils-11-2024-0148",
       "https://doi.org/10.3390/cmtr19040039",
-      "https://doi.org/10.1111/bjet.70047",
       "https://doi.org/10.11648/j.stpp.20261002.13",
       "https://doi.org/10.1145/3817001",
       "https://doi.org/10.48550/arxiv.2510.19252",
       "https://doi.org/10.48550/arxiv.2607.11881",
-      "https://doi.org/10.62381/h261619",
+      "https://doi.org/10.5281/zenodo.19353467",
       "https://doi.org/10.24197/h4q4ec21"
     ]
   },
-  "rejected_candidate_count": 59,
+  "rejected_candidate_count": 67,
   "entity_changes": {
     "papers_added": 10,
     "references_added": 0,
-    "systems_updated": 26,
+    "systems_updated": 28,
     "people_updated": 5,
     "tech_stack_updated": 0,
     "timeline_extended": 0
   },
   "highlights": [
-    "Generative AI and Extended Reality in Collaborative Architectural Design Education: An Exploratory Studio Study",
-    "The Paradox of Agency-Preserving AI: Negotiating Learner Agency in Layered Human-AI Interactions",
-    "What the submission does not show: Complexifying cognitive offloading in students' mathematical work with LLMs",
-    "RegulaTutor: A Theory-Informed Framework for Long-Term Personalized Learning",
-    "An Empirical Study on how Computing Students Interact with Large Language Models for Learning Purposes",
-    "What do you mean by human-AI collaboration: Prerequisite functions and the affordances needed to achieve it",
-    "Regulating the AI Tutor: Intentions, Help-Seeking, and Self-Regulated Learning in Adolescent GenAI Use",
-    "Capture-Calibrate-Coach: A Graph-Based Framework for Knowledge Monitoring Estimation and Adaptive Feedback"
+    "On Applications of Natural Language Processing and Artificial Intelligence in Intelligent Tutoring Systems",
+    "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+    "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+    "Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker",
+    "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
+    "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
+    "Enabling Equitable and Scalable Education Through AI:Adoption, Challenges, and Opportunities",
+    "Tutores de IA: desempeño asistido, aprendizaje autónomo y transferencia / AI tutors: assisted performance, unaided learning and transfer"
   ],
   "insights": [
     "Weekly run completed; only items passing relevance + dedup filters were appended.",
