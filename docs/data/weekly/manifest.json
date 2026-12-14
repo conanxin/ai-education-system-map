@@ -156,8 +156,8 @@
   "dashboard_summary_updated_at": "2026-12-14T12:21:20.055306+00:00",
   "dashboard_summary_error": null,
   "publish_requested": true,
-  "publish_status": "pending",
-  "publish_commit": null,
+  "publish_status": "committed",
+  "publish_commit": "7c52c0e2177325446657958786841228c7863edd",
   "publish_error": null,
-  "pages_expected_to_rebuild": false
+  "pages_expected_to_rebuild": true
 }
