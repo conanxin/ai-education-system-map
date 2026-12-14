@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Search hits that failed the relevance gate. Not shown as papers; move an entry's `record` back into papers.json to restore it.",
-  "updated_at": "2026-12-07T01:07:34.751553+00:00",
+  "updated_at": "2026-12-14T12:21:19.235333+00:00",
   "items": [
     {
       "title": "MAMath-Bench: Process-Aware and Robust Evaluation of Multimodal Multi-Agent Mathematical Reasoning",
@@ -1657,6 +1657,33 @@
       "status": "rejected_by_filter",
       "week_tag": "2026-W50",
       "queued_at": "2026-12-07T01:07:34.751548+00:00"
+    },
+    {
+      "title": "Single Agent vs Multi-agent AI Systems",
+      "url": "https://doi.org/10.5281/zenodo.24857416",
+      "source_id": "search_fallback:openalex",
+      "reason": "no_education_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W51",
+      "queued_at": "2026-12-14T12:21:19.235295+00:00"
+    },
+    {
+      "title": "AI Tutors vs. Human Teachers A Systematic Review of Learning Outcomes (2020–2026)",
+      "url": "https://doi.org/10.5281/zenodo.23695990",
+      "source_id": "search_fallback:openalex",
+      "reason": "noise_pattern",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W51",
+      "queued_at": "2026-12-14T12:21:19.235317+00:00"
+    },
+    {
+      "title": "Do Student–ChatGPT Dialogues Incrementally Predict Learning Outcomes? Out-of-Sample Evidence from Two Datasets",
+      "url": "https://doi.org/10.83249/qy9b-e645",
+      "source_id": "search_fallback:openalex",
+      "reason": "no_ai_agent_context",
+      "status": "rejected_by_filter",
+      "week_tag": "2026-W51",
+      "queued_at": "2026-12-14T12:21:19.235322+00:00"
     }
   ]
 }

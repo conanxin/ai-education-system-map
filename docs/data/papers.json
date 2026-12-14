@@ -90,7 +90,7 @@
     "institution": "Google Research",
     "summary": "Three-stage prompt+topology optimisation. Key finding: \"optimise individual agents before composition\"; an optimised single agent with Self-Consistency beats a 9-agent SC with default prompts. Direct evidence that naive agent-counting hurts.",
     "tags": [],
-    "last_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-14T12:21:19.225626+00:00",
     "record_type": "scholarly_paper",
     "year": "2025"
   },
@@ -108,7 +108,7 @@
     "source_id": "arxiv-abs-2308.08155",
     "year": "2023",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-14T12:21:19.225626+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -125,7 +125,7 @@
     "source_id": "arxiv-abs-2512.08296",
     "year": "2025",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-14T12:21:19.225626+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -142,7 +142,7 @@
     "source_id": "arxiv-abs-2605.12923",
     "year": "2026",
     "first_seen": "2026-07-02T10:05:41.625041+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00",
+    "last_seen": "2026-12-14T12:21:19.225626+00:00",
     "record_type": "scholarly_paper"
   },
   {
@@ -298,7 +298,7 @@
     "year": "2026",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-02T01:05:37.605129+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2608.30968",
@@ -456,7 +456,7 @@
     "key": "arxiv:2610.38950",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2607.14046",
@@ -473,7 +473,7 @@
     "key": "arxiv:2607.14046",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2606.27398",
@@ -509,7 +509,7 @@
     "key": "doi:10.1108/ils-11-2024-0148",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://doi.org/10.1111/bjet.70047",
@@ -528,7 +528,7 @@
     "key": "doi:10.1111/bjet.70047",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-16T01:05:24.388116+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.23058",
@@ -942,7 +942,7 @@
     "key": "arxiv:2611.31573",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.31335",
@@ -964,7 +964,7 @@
     "key": "arxiv:2610.31335",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2610.13399",
@@ -989,7 +989,7 @@
     "key": "arxiv:2610.13399",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2609.33750",
@@ -1011,7 +1011,7 @@
     "key": "arxiv:2609.33750",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2606.15509",
@@ -1032,7 +1032,7 @@
     "key": "arxiv:2606.15509",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2606.08568",
@@ -1055,7 +1055,7 @@
     "key": "arxiv:2606.08568",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2605.25419",
@@ -1083,7 +1083,7 @@
     "key": "arxiv:2605.25419",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2605.24142",
@@ -1106,7 +1106,7 @@
     "key": "arxiv:2605.24142",
     "record_type": "scholarly_paper",
     "first_seen": "2026-11-30T01:03:55.118772+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://doi.org/10.5281/zenodo.20133747",
@@ -1239,7 +1239,7 @@
     "key": "arxiv:2612.02967",
     "record_type": "scholarly_paper",
     "first_seen": "2026-12-07T01:07:34.735227+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://arxiv.org/abs/2611.36822",
@@ -1261,7 +1261,7 @@
     "key": "arxiv:2611.36822",
     "record_type": "scholarly_paper",
     "first_seen": "2026-12-07T01:07:34.735227+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://doi.org/10.55041/ijsmt.v2i4.108",
@@ -1280,7 +1280,7 @@
     "key": "doi:10.55041/ijsmt.v2i4.108",
     "record_type": "scholarly_paper",
     "first_seen": "2026-12-07T01:07:34.735227+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://doi.org/10.5281/zenodo.23580338",
@@ -1299,7 +1299,7 @@
     "key": "doi:10.5281/zenodo.23580338",
     "record_type": "scholarly_paper",
     "first_seen": "2026-12-07T01:07:34.735227+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://doi.org/10.5281/zenodo.24625947",
@@ -1318,7 +1318,7 @@
     "key": "doi:10.5281/zenodo.24625947",
     "record_type": "scholarly_paper",
     "first_seen": "2026-12-07T01:07:34.735227+00:00",
-    "last_seen": "2026-12-07T01:07:34.735227+00:00"
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   },
   {
     "id": "https://doi.org/10.1007/s10648-026-10202-y",
@@ -1338,5 +1338,43 @@
     "record_type": "scholarly_paper",
     "first_seen": "2026-12-07T01:07:34.735227+00:00",
     "last_seen": "2026-12-07T01:07:34.735227+00:00"
+  },
+  {
+    "id": "https://doi.org/10.1080/0144929x.2026.2706668",
+    "title": "From affordance offers to uptake depth: examining hybrid intelligence in human–AI collaborative academic writing",
+    "url": "https://doi.org/10.1080/0144929x.2026.2706668",
+    "institution": "",
+    "summary": "The significant and widespread influence of generative Artificial Intelligence (AI) in education has intensified attention to the emerging concept of Hybrid Intelligence (HI), which emphasises learners’ capacities to co-construct knowledge and advance task performance in coordination with AI. In higher education, academic writing has become a critical testbed for HI, as generative AI systems are increasingly embedded in students’ composing practices. Although contemporary research has examined learners’ interactions with AI in academic writing, HI perspectives that simultaneously account for A",
+    "tags": [
+      "fallback-search",
+      "openalex-search"
+    ],
+    "source_id": "search_fallback:openalex",
+    "publication_type": "article",
+    "openalex_id": "https://openalex.org/W7171539011",
+    "year": "2026",
+    "key": "doi:10.1080/0144929x.2026.2706668",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-14T12:21:19.225626+00:00",
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
+  },
+  {
+    "id": "https://doi.org/10.3991/ijep.v16i7.63680",
+    "title": "Rethinking Problem-Solving Skills in Physics Education: The Convergence of the Flipped Classroom and AI-Supported Learning",
+    "url": "https://doi.org/10.3991/ijep.v16i7.63680",
+    "institution": "",
+    "summary": "Developing problem-solving skills is one of the main challenges in teaching physics at the university level, especially when students resort to mechanically repeating algorithmic processes instead of integrating the conceptual, phenomenological aspects with mathematical modeling and the physical interpretation of the results. This study evaluated the effect of an artificial intelligence-assisted flipped classroom on the development of problem-solving skills among college students enrolled in Physics I at a Peruvian university. This was an applied research study with a quantitative approach and",
+    "tags": [
+      "fallback-search",
+      "openalex-search"
+    ],
+    "source_id": "search_fallback:openalex",
+    "publication_type": "article",
+    "openalex_id": "https://openalex.org/W7247706737",
+    "year": "2026",
+    "key": "doi:10.3991/ijep.v16i7.63680",
+    "record_type": "scholarly_paper",
+    "first_seen": "2026-12-14T12:21:19.225626+00:00",
+    "last_seen": "2026-12-14T12:21:19.225626+00:00"
   }
 ]
